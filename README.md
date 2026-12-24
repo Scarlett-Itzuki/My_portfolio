@@ -1,4 +1,4 @@
-🌐 Angel Calleja - Fullstack Programmer Portfolio
+🌐 Fullstack Programmer Portfolio
 
 Este es mi portafolio web, donde muestro mis habilidades, experiencia y proyectos como desarrollador Fullstack. 
 Mi objetivo es crear soluciones dinámicas y funcionales para proyectos web, aprovechando herramientas y tecnologías modernas.
